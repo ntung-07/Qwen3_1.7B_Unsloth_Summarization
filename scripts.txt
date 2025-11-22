@@ -1,0 +1,4 @@
+vllm serve Qwen/Qwen3-0.6B --reasoning-parser qwen3 --gpu-memory-utilization 0.5
+vllm serve Qwen/Qwen3-1.7B --reasoning-parser qwen3 --gpu-memory-utilization 0.8 --port 8585
+vllm serve Qwen/Qwen3-4B-Instruct-2507 --reasoning-parser qwen3 --max-model-len 8192 --gpu-memory-utilization 0.9
+vllm serve Qwen/Qwen3-8B --reasoning-parser qwen3 --max-model-len 8192 --gpu-memory-utilization 0.9
